@@ -42,7 +42,7 @@ import java.util.Collection;
  * test generation process. Configuration is loaded from Settings, including the list
  * of controllers and services to process.
  * </p>
- *
+ 
  * @see RestControllerParser for controller test generation
  * @see ServicesParser for service test generation
  * @see Settings for configuration management
