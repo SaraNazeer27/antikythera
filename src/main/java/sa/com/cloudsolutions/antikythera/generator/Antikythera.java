@@ -23,6 +23,30 @@ import java.nio.file.StandardCopyOption;
 
 import java.util.Collection;
 
+/**
+ * Main orchestrator class for the Antikythera test generation framework.
+ * <p>
+ * This singleton class is responsible for generating automated tests for Spring applications,
+ * including both API tests for REST controllers and unit tests for service classes.
+ * It handles the complete test generation lifecycle including:
+ * <ul>
+ *   <li>Preprocessing and setting up the test project structure</li>
+ *   <li>Copying base files, templates, and resources to the output directory</li>
+ *   <li>Parsing and generating tests for REST controllers defined in configuration</li>
+ *   <li>Parsing and generating unit tests for service classes</li>
+ *   <li>Managing Maven dependencies and project configuration</li>
+ * </ul>
+ * </p>
+ * <p>
+ * The class uses a singleton pattern to ensure a single instance manages the entire
+ * test generation process. Configuration is loaded from Settings, including the list
+ * of controllers and services to process.
+ * </p>
+ *
+ * @see RestControllerParser for controller test generation
+ * @see ServicesParser for service test generation
+ * @see Settings for configuration management
+ */
 @SuppressWarnings("java:S6548")
 public class Antikythera {
 
